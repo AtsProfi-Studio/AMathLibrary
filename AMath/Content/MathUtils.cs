@@ -1,4 +1,4 @@
-﻿namespace AMath.Math
+﻿namespace AMath
 {
     public static class MathUtils
     {

@@ -1,4 +1,4 @@
-﻿namespace AMath.Math.Core
+﻿namespace AMath
 {
     public struct Matrix4x4
     {

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\atspr\\Desktop\\TestLibrary\\AMath\\AMath\\AMath.csproj",
+      "projectUniqueName": "C:\\Users\\atspr\\Desktop\\AMath\\AMathLibrary\\AMath\\AMath.csproj",
       "projectName": "AMath",
-      "projectPath": "C:\\Users\\atspr\\Desktop\\TestLibrary\\AMath\\AMath\\AMath.csproj",
+      "projectPath": "C:\\Users\\atspr\\Desktop\\AMath\\AMathLibrary\\AMath\\AMath.csproj",
       "packagesPath": "C:\\Users\\atspr\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\atspr\\Desktop\\TestLibrary\\AMath\\AMath\\obj\\",
+      "outputPath": "C:\\Users\\atspr\\Desktop\\AMath\\AMathLibrary\\AMath\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,4 +1,4 @@
-﻿namespace ATypes.Math
+﻿namespace AMath
 {
     public struct Vector3
     {

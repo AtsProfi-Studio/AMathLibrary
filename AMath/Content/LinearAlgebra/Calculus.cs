@@ -1,4 +1,4 @@
-﻿namespace ATypes.Math
+﻿namespace AMath
 {
     public class Calculus
     {

@@ -1,6 +1,6 @@
 is_global = true
 build_property.RootNamespace = AMath
-build_property.ProjectDir = C:\Users\atspr\Desktop\TestLibrary\AMath\AMath\
+build_property.ProjectDir = C:\Users\atspr\Desktop\AMath\AMathLibrary\AMath\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTUseWindowsUIXamlProjections = false
