@@ -1,0 +1,6 @@
+C:\Users\atspr\Desktop\TestLibrary\AMath\AMath\obj\Debug\netstandard2.0\AMath.csproj.AssemblyReference.cache
+C:\Users\atspr\Desktop\TestLibrary\AMath\AMath\obj\Debug\netstandard2.0\AMath.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\atspr\Desktop\TestLibrary\AMath\AMath\obj\Debug\netstandard2.0\AMath.AssemblyInfoInputs.cache
+C:\Users\atspr\Desktop\TestLibrary\AMath\AMath\obj\Debug\netstandard2.0\AMath.AssemblyInfo.cs
+C:\Users\atspr\Desktop\TestLibrary\AMath\AMath\obj\Debug\netstandard2.0\AMath.csproj.CoreCompileInputs.cache
+C:\Users\atspr\Desktop\TestLibrary\AMath\AMath\obj\Debug\netstandard2.0\AMath.sourcelink.json

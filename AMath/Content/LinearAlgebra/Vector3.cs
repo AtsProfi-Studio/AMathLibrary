@@ -49,9 +49,9 @@
             return new Vector3(_x / length, _y / length, _z / length);
         }
 
-        public override bool Equals(Object? obj)
+        public override bool Equals(Object obj)
         {
-            if (obj is not Vector3 other)
+            if (!(obj is Vector3 other))
                 return false;
 
             return _x == other._x && _y == other._y && _z == other._z;
@@ -59,7 +59,15 @@
 
         public override int GetHashCode()
         {
-            return HashCode.Combine(_x, _y, _z);
+            unchecked
+            {
+                int hash = 17;
+
+                hash = hash * 23 + _x.GetHashCode();
+                hash = hash * 23 + _y.GetHashCode();
+                hash = hash * 23 + _z.GetHashCode();
+                return hash;
+            }
         }
 
         public static Boolean operator ==(Vector3 v1, Vector3 v2) => v1.Equals(v2);

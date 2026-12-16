@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\atspr\\source\\repos\\AMath\\AMath\\AMath.csproj": {}
+    "C:\\Users\\atspr\\Desktop\\TestLibrary\\AMath\\AMath\\AMath.csproj": {}
   },
   "projects": {
-    "C:\\Users\\atspr\\source\\repos\\AMath\\AMath\\AMath.csproj": {
+    "C:\\Users\\atspr\\Desktop\\TestLibrary\\AMath\\AMath\\AMath.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\atspr\\source\\repos\\AMath\\AMath\\AMath.csproj",
+        "projectUniqueName": "C:\\Users\\atspr\\Desktop\\TestLibrary\\AMath\\AMath\\AMath.csproj",
         "projectName": "AMath",
-        "projectPath": "C:\\Users\\atspr\\source\\repos\\AMath\\AMath\\AMath.csproj",
+        "projectPath": "C:\\Users\\atspr\\Desktop\\TestLibrary\\AMath\\AMath\\AMath.csproj",
         "packagesPath": "C:\\Users\\atspr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\atspr\\source\\repos\\AMath\\AMath\\obj\\",
+        "outputPath": "C:\\Users\\atspr\\Desktop\\TestLibrary\\AMath\\AMath\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -22,15 +22,15 @@
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
-          "net9.0"
+          "netstandard2.1"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
             "projectReferences": {}
           }
         },
@@ -47,8 +47,8 @@
         "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
           "imports": [
             "net461",
             "net462",
@@ -61,11 +61,11 @@
           "assetTargetFallback": true,
           "warn": true,
           "frameworkReferences": {
-            "Microsoft.NETCore.App": {
+            "NETStandard.Library": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.316/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.316\\RuntimeIdentifierGraph.json"
         }
       }
     }

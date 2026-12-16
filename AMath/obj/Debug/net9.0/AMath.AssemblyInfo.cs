@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AMath")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26736a7b71753bba2b6cf1dabbd6f3f849982c13")]
 [assembly: System.Reflection.AssemblyProductAttribute("AMath")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AMath")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
